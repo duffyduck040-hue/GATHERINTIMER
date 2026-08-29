@@ -1,0 +1,10 @@
+DEATH VALLEY RADAR V6 - HIZLI KURULUM
+
+1) ZIP'i aç.
+2) index.html + death-valley-map.png + design-reference.png dosyalarını GitHub repo köküne koy.
+3) Commit.
+4) Settings > Pages > Deploy from branch > main / root.
+5) Site açıldığında hazırdır.
+
+Not: Bu sürüm ek sunucu gerektirmez. Sayaçlar cihazın localStorage alanında tutulur.
+Harita noktasına tıklamak sayaç başlatmaz; sadece seçer. Sayaç yalnızca TOPLANDI · BAŞLAT ile başlar.
